@@ -1,0 +1,18 @@
+{
+  "commit_id": "79f04772-c27b-460d-871c-bff90029e48a",
+  "test_id": "ccdafa9d-b0c6-4e28-bb28-d98e61113874",
+  "testcase_id": "01M8GCPESWJ2Q89K31E7K9M0QK",
+  "project_id": "01M8FC9WC88JN9T3KNBW3NFGEM",
+  "folder_id": "01M8FCA1Z04D7Z1510J9NTBRDC",
+  "org_id": "3455963",
+  "session_name": "2026-11-28T06-23-07",
+  "executions": [
+    {
+      "execution_id": "963d88cb-26f7-4892-a93b-6f8cd32d1351",
+      "run_kind": "replay",
+      "status": "passed",
+      "valid": true,
+      "at": "2026-11-28T07:09:13.608Z"
+    }
+  ]
+}

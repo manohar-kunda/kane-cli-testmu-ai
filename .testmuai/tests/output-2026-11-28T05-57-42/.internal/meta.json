@@ -1,0 +1,18 @@
+{
+  "commit_id": "5cc24e36-918c-44fc-8587-f619ff7ce439",
+  "test_id": "6eaecaea-116d-43cd-b017-d8c5510b3a82",
+  "testcase_id": "01M8GBFPWDAGSXG4PN9GK3CD1H",
+  "project_id": "01M8FC9WC88JN9T3KNBW3NFGEM",
+  "folder_id": "01M8FCA1Z04D7Z1510J9NTBRDC",
+  "org_id": "3455963",
+  "session_name": "2026-11-28T05-57-42",
+  "executions": [
+    {
+      "execution_id": "7184f36f-bcac-4010-b691-9f482a835d62",
+      "run_kind": "author",
+      "status": "broken",
+      "valid": true,
+      "at": "2026-11-28T06:10:51.340Z"
+    }
+  ]
+}
